@@ -29,3 +29,12 @@ Spark股票分析项目为自己学习的一个玩票项目，主要通过实时
 
 ### 计划与安排
 - [任务分解](Task)
+
+### 学习参考资料
+- [Scala](Scala)
+- [Spark]
+ - MLLib(Spark-MLLib)
+ - Spark SQL(Spark-SQL)
+ - Spark Streaming(Spark-Streaming)
+ - GraphX(Spark-GraphX)
+ - Others（Others）
