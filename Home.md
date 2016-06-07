@@ -37,4 +37,4 @@ Spark股票分析项目为自己学习的一个玩票项目，主要通过实时
  - [Spark SQL](Spark-SQL)
  - [Spark Streaming](Spark-Streaming)
  - [GraphX](Spark-GraphX)
- - [Others]（Others）
+ - [Others](Others)
